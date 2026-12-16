@@ -1,0 +1,11 @@
+.bsp/
+.build/
+.swiftpm/
+
+crypto/lib/
+crypto/target/
+
+xtool/
+
+.DS_Store
+*.ipa
