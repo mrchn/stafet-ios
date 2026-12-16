@@ -1,0 +1,4 @@
+version: 1
+bundleID: cc.stafet.ios
+product: Stafet
+infoPath: Info.plist
