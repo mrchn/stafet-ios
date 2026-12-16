@@ -172,8 +172,7 @@ final class ScannerController: UIViewController, AVCaptureMetadataOutputObjectsD
 			!finished,
 			let value = metadataObjects
 				.compactMap({
-					($0 as? AVMetadataMachineReadableCodeObject)
-						?.stringValue
+					($0 as? AVMetadataMachineReadableCodeObject)?.stringValue
 				})
 				.first
 		else { return }
