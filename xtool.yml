@@ -2,3 +2,6 @@ version: 1
 bundleID: cc.stafet.ios
 product: Stafet
 infoPath: Info.plist
+resources:
+  - Resources/CompiledIcon/Assets.car
+  - Resources/CompiledIcon/Stafet60x60@2x.png
