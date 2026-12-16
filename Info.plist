@@ -13,6 +13,22 @@
 		<key>CFBundleVersion</key>
 		<string>1</string>
 
+		<key>CFBundleIcons</key>
+		<dict>
+			<key>CFBundlePrimaryIcon</key>
+			<dict>
+
+				<key>CFBundleIconFiles</key>
+				<array>
+					<string>Stafet60x60</string>
+				</array>
+
+				<key>CFBundleIconName</key>
+				<string>Stafet</string>
+
+			</dict>
+		</dict>
+
 		<key>NSCameraUsageDescription</key>
 		<string>Сканирование QR-приглашений.</string>
 
