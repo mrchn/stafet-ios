@@ -1,8 +1,8 @@
 {
   "fill" : {
     "linear-gradient" : [
-      "srgb:0.04850,0.04850,0.05150,1.00000",
-      "srgb:0.04850,0.04850,0.05150,1.00000"
+      "srgb:0.47500,0.44200,0.83800,1.00000",
+      "srgb:0.61733,0.59680,0.84320,1.00000"
     ],
     "orientation" : {
       "start" : {
@@ -17,7 +17,7 @@
   },
   "groups" : [
     {
-      "blend-mode" : "plus-lighter",
+      "blend-mode" : "normal",
       "blur-material" : null,
       "hidden" : false,
       "layers" : [
@@ -26,8 +26,8 @@
           "fill" : "automatic",
           "glass" : true,
           "hidden" : false,
-          "image-name" : "stafet-flight-1.svg",
-          "name" : "stafet-flight-1",
+          "image-name" : "Frame 1.png",
+          "name" : "Frame 1",
           "opacity" : 1,
           "position" : {
             "scale" : 1,
@@ -48,49 +48,18 @@
         ]
       },
       "refractivity" : {
-        "depth" : 0.77,
+        "depth" : 0,
         "enabled" : false,
-        "strength" : -0.72
+        "strength" : 0.5
       },
       "shadow" : {
         "kind" : "neutral",
-        "opacity" : 0.5
+        "opacity" : 1.18
       },
       "specular" : true,
       "translucency" : {
         "enabled" : true,
-        "value" : 0.23
-      }
-    },
-    {
-      "blend-mode" : "normal",
-      "hidden" : false,
-      "layers" : [
-        {
-          "blend-mode" : "normal",
-          "fill" : "none",
-          "glass" : false,
-          "hidden" : false,
-          "image-name" : "Radial Background.png",
-          "name" : "Radial Background",
-          "opacity" : 1,
-          "position" : {
-            "scale" : 1,
-            "translation-in-points" : [
-              0,
-              0
-            ]
-          }
-        }
-      ],
-      "name" : "Radial Background",
-      "opacity" : 1,
-      "position" : {
-        "scale" : 1,
-        "translation-in-points" : [
-          0,
-          0
-        ]
+        "value" : 0.72
       }
     }
   ],
